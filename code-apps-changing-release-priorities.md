@@ -2,7 +2,7 @@
 
 Building an application is one challenge. Keeping its changes organized when business priorities shift is another.
 
-I encountered this while developing a project management and prioritization. The application began in App Builder, and we transitioned it into Power Apps Code Apps as development continued.
+I encountered this while developing a project management and prioritization tool. The application began in App Builder, and we transitioned it into Power Apps Code Apps as development continued.
 
 The interface became a significant part of the experience: a dashboard-style application that brought project information and prioritization into a more visual, interactive workspace. But as the application developed, I found myself spending more time thinking about what happened behind the interface.
 
